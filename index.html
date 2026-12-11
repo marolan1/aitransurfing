@@ -9,7 +9,7 @@
 <style>
   :root{
     --bg:#0b1017; --card:#121a24; --card2:#0f1620;
-    --text:#e6edf3; --muted:#8ca0b3;
+    --text:#e6edf3; --muted:#9db0c2;
     --green:#2be8a0; --cyan:#4cc3ff;
     --line:#1e2a38;
   }
@@ -28,6 +28,11 @@
   .brand img{width:72px; height:72px; border-radius:50%; border:2px solid var(--green); box-shadow:0 0 24px rgba(43,232,160,.35);}
   .brand h1{font-size:26px; letter-spacing:.3px;}
   .brand .sub{color:var(--muted); font-size:14px; margin-top:4px;}
+  @media (max-width:560px){
+    .brand{flex-direction:column; align-items:flex-start; gap:12px;}
+    .brand img{width:64px; height:64px;}
+    .brand h1{font-size:22px;}
+  }
   .badges{margin-top:20px; display:flex; flex-wrap:wrap; gap:8px;}
   .badge{border:1px solid var(--line); background:var(--card2); color:var(--muted);
          padding:6px 12px; border-radius:999px; font-size:13px;}
